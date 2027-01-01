@@ -21,7 +21,7 @@ How I plan to fix it:
 - **Note:** The CSV dataset is not stored in this repository. Please check the Kaggle dataset link to get the raw data.
 - **Columns:** `order_id`, `date`, `item_name`, `item_type`, `item_price`, `quantity`, `transaction_amount`, `transaction_type`, `received_by`, `time_of_sale` (1,000 rows in total).
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 - **Language:** Python
 - **Environment:** Google Colab
 - **Libraries:** Pandas, NumPy, Matplotlib, Seaborn
