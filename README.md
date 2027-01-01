@@ -31,7 +31,7 @@ How I plan to fix it:
 2. **Column Changes:** Renamed `received_by` to `Gender` and changed `"Mr."` / `"Mrs."` to `"Male"` / `"Female"`.
 3. **Date Formatting:** Fixed mixed date formats using `pd.to_datetime(..., format="mixed")` and created separate columns for `Year`, `Month`, `Day of the Date`, and `week` (first, second, third, and last week).
 4. **Exploratory Data Analysis (EDA):** Checked orders, quantities sold, and total money made by item, gender, month, time of day, week of the month, and payment type.
-5. **Data Visualization:** Used bar charts, pie charts, and line plots to show the patterns and compare the items.
+5. **Data Visualization:** Used bar charts, pie charts, and line plots to show the patterns and compare the items via _matplotlib_ and _seaborn_.
 
 ## Key Insights
 - **Orders & Quantity:** Cold Coffee (161 orders, 1,361 sold) and Panipuri (150 orders, 1,226 sold) are the most popular. Sandwiches have the fewest orders (129), and Vadapav has the lowest total quantity sold (1,006).
