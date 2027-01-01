@@ -42,6 +42,7 @@ How I plan to fix it:
 - **Time of Day:** Nighttime brings in the highest quantity and the most revenue, especially for Frankie, Sandwich, and Cold Coffee.
 - **Weeks:** The last week of the month has the most orders and highest revenue, followed by the first week.
 - **Payments:** Customers pay with Cash more often than Online.
+Note: Business recommendations are mentioned in the documentation. See the full report in [EDA on Balaji Fast Food Sales.docx](EDA%20on%20Balaji%20Fast%20Food%20Sales.docx).
 
 ## Repository Structure
 ```
